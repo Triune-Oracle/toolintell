@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TSCP-PL Conversation Archive Schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "document_type",
+    "title",
+    "generated_at",
+    "participants",
+    "metadata",
+    "phases",
+    "overall_classification"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "document_type": { "type": "string" },
+    "title": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "timezone": { "type": "string" },
+    "participants": { "type": "object" },
+    "metadata": { "type": "object" },
+    "key_artifacts": { "type": "array" },
+    "phases": { "type": "array" },
+    "overall_classification": { "type": "object" },
+    "permanence_notes": { "type": "object" },
+    "end_of_archive": { "type": "string" }
+  },
+  "additionalProperties": false
+}
