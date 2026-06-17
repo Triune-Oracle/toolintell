@@ -1,0 +1,73 @@
+# Shield core operational environment secrets
+.env
+.env.example
+*.enc
+.operator_key.enc
+
+# Isolate system history & environment configuration blocks
+.*_history*
+.bashrc
+.zshrc
+.gitconfig
+.ssh/
+.cargo/
+.npm/
+.nvm/
+.cache/
+.config/
+.local/
+.ipfs/
+.pm2/
+__pycache__/
+node_modules/
+
+# Protect Multi-Agent Personas and Swarm Architecture files
+agent_*.py
+*.GOLDEN.py
+capri_executive/
+triune-swarm-engine/
+triune-orchestrator/
+mirror-watcher-ai/
+DetetheredAI/
+swarm_ops/
+swarm_output/
+.agents/
+
+# Ignore loose backups, stray downloads, and zip archives
+*.zip
+*.tar.gz
+*.backup
+*.bak
+*.broken_backup
+*.log
+anomaly_log
+hits.json
+Host:
+GET
+Accept:
+User-Agent:
+=
+
+# Target loose JavaScript utilities & lockfiles
+*.js
+*.json
+*.mjs
+*.ts
+*.tsx
+!artifacts/*.json
+
+# Target local database storage layers
+*.db
+*.sql
+*.backup
+*.backup*
+
+# Target Android environment residues and loose binaries
+.android/
+.expo/
+.railway/
+.claude/
+.codex-cas/
+App.tsx
+DEPLOYMENT_LOG.txt
+TRIUMVIRATE
